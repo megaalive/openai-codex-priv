@@ -2,9 +2,19 @@
 
 **Investigation date:** January 1, 2027 (UTC+7) · **Internal application version:** `26.1218.102019`
 
-Two researchers report that ChatGPT / Codex Desktop sent Git changes to an analytics endpoint even with model training and local analytics disabled. Their macOS and Linux tests used synthetic files. On the Windows installation examined here, the application contains the same event and field names. **We found 28 failed attempts to start capture and no evidence of a successful upload from this computer.** The available logs cannot rule one out.
+Two researchers report that ChatGPT / Codex Desktop sent Git changes to an analytics endpoint even with model training and local analytics disabled. Their macOS and Linux tests used synthetic files. On the Windows installation examined here, the application contains the same event and field names. **We found 28 failed starts of Git-diff capture. Whether a background Git-diff upload succeeded on this computer remains unresolved.**
 
 [Windows evidence](evidence/windows-observations.json) · [Read-only verification script](tools/collect.mjs) · [macOS report](https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass) · [Linux report in openai/codex #71902](https://github.com/openai/codex/issues/71902)
+
+## Follow-up · Windows session and traffic review
+
+| Question | Evidence from this computer |
+|---|---|
+| Did the client send analytics requests? | Yes. The native client logged 188 POST records on the `/codex/` analytics route, with 170 HTTP 200 and 18 HTTP 400 responses. Their bodies were unavailable. |
+| Did local code enter the model context? | Likely during a coding task. One source declaration from a file-read result reappeared verbatim in a later model tool call. |
+| Did the reported `/wham/` event transmit a Git diff? | Unconfirmed. Neither the reported route nor the specific event appeared in retained native logs. The two Git-associated sessions predate those logs. |
+
+Read the [follow-up report](reports/windows-follow-up.md), inspect the [redacted counts](evidence/history-summary.json), or review the [offline verifier](tools/verify-history.cjs). The code-reuse finding does not identify the contents of any analytics request.
 
 ## What the network tests showed
 
@@ -94,11 +104,11 @@ The script uses Windows PowerShell for package discovery and checks whether Git 
 2. For each matching log, the JSON gives a SHA-256 digest of the original file and one-based line numbers with UTC dates. A custodian with the originals can match the file digest and inspect those lines locally. Appending or rotating logs changes the digest.
 3. Sum the warning records by UTC date and compare them with the table. Two collection runs returned identical hashes for both archives and the five matching logs.
 
-The public records omit raw logs, filenames, local paths, account identifiers, project content and exact event times. Hashes allow comparison with originals. They cannot independently authenticate unpublished logs. The network observations above come from the linked researchers. This repository contains no original packet capture.
+The public records omit raw logs, filenames, local paths, account identifiers, project content and exact event times. Hashes allow comparison with originals. They cannot independently authenticate unpublished logs. The macOS and Linux traffic captures come from the linked researchers. The Windows response counts come from local client logs. This repository contains no original packet capture.
 
 ## Risk and precautions
 
-The potential impact is high for repositories containing live credentials or confidential unpublished changes. Actual disclosure from this Windows computer remains unconfirmed.
+The potential impact is high for repositories containing live credentials or confidential unpublished changes. Background disclosure of Git changes from this Windows computer remains unconfirmed.
 
 - Keep sensitive working trees out of the affected Desktop workflow pending clarification. For lower-risk work, use a clean, isolated copy with only the files needed. The standalone CLI can still transmit task context to a remote model.
 - Keep secrets outside the working tree. Check ignore rules for local environment files, keys and exports. [Git's documentation](https://git-scm.com/docs/gitignore) explains why ignore rules do not protect files already tracked.
