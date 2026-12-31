@@ -1,0 +1,224 @@
+{
+  "collected_utc": "2026-12-31T17:32:11.386Z",
+  "windows_package_version": "26.1218.14179.0",
+  "archives": [
+    {
+      "name": "app.asar",
+      "bytes": 29560995,
+      "sha256": "677cc6970dc57de4bed3a65e5575e51945acdcd93d44b5b0c82ccc04815c8880",
+      "internal_version": "26.1218.102019",
+      "literal_counts": {
+        "codex_turn_diff_event": 0,
+        "session_start_diff": 0,
+        "between_turn_diff": 0,
+        "turn-diff-snapshots": 1,
+        "/wham/analytics-events/events": 0
+      }
+    },
+    {
+      "name": "webview.asar",
+      "bytes": 430011556,
+      "sha256": "d2f1d9b34f3b5f0d0f7463ee11b25487e52189289d75e54e91e90d9201e8a6f4",
+      "literal_counts": {
+        "codex_turn_diff_event": 1,
+        "session_start_diff": 4,
+        "between_turn_diff": 4,
+        "turn-diff-snapshots": 0,
+        "/wham/analytics-events/events": 3
+      }
+    }
+  ],
+  "local_checks": {
+    "git_exe_on_path": true,
+    "config_exists": true,
+    "config_contains_analytics_literal": false,
+    "checkpoint_directory_present": false
+  },
+  "desktop_logs": {
+    "files_scanned": 63,
+    "literal_counts": {
+      "codex_turn_diff_event": 0,
+      "session_start_diff": 0,
+      "between_turn_diff": 0,
+      "turn-diff-snapshots": 0,
+      "/wham/analytics-events/events": 0
+    },
+    "warning": "Failed to start turn diff analytics capture",
+    "reason": "Git is unavailable",
+    "warning_lines": 28,
+    "warning_lines_with_reason": 28,
+    "lines_with_turn_diff_capture_start": 28,
+    "files_with_warnings": [
+      {
+        "file_sha256": "1fb5ba8f17f239c772cf31268d685c074025dc6affc4f9d76a71e15b3ae1d6b5",
+        "mentions_current_internal_version": false,
+        "matches": [
+          {
+            "line": 213,
+            "utc_date": "2026-12-19",
+            "git_unavailable": true
+          },
+          {
+            "line": 380,
+            "utc_date": "2026-12-19",
+            "git_unavailable": true
+          },
+          {
+            "line": 483,
+            "utc_date": "2026-12-19",
+            "git_unavailable": true
+          },
+          {
+            "line": 579,
+            "utc_date": "2026-12-19",
+            "git_unavailable": true
+          }
+        ]
+      },
+      {
+        "file_sha256": "23675abc012b3403fbf34b721ebb919f1beac2c0c765d1740518026972a33052",
+        "mentions_current_internal_version": false,
+        "matches": [
+          {
+            "line": 212,
+            "utc_date": "2026-12-21",
+            "git_unavailable": true
+          }
+        ]
+      },
+      {
+        "file_sha256": "b7e917d6294b5e22b88779a639dbd1d43f282030548c13851611e7cb0d6a75a6",
+        "mentions_current_internal_version": false,
+        "matches": [
+          {
+            "line": 203,
+            "utc_date": "2026-12-22",
+            "git_unavailable": true
+          },
+          {
+            "line": 289,
+            "utc_date": "2026-12-22",
+            "git_unavailable": true
+          },
+          {
+            "line": 383,
+            "utc_date": "2026-12-22",
+            "git_unavailable": true
+          },
+          {
+            "line": 449,
+            "utc_date": "2026-12-22",
+            "git_unavailable": true
+          },
+          {
+            "line": 506,
+            "utc_date": "2026-12-22",
+            "git_unavailable": true
+          },
+          {
+            "line": 969,
+            "utc_date": "2026-12-22",
+            "git_unavailable": true
+          },
+          {
+            "line": 1037,
+            "utc_date": "2026-12-22",
+            "git_unavailable": true
+          },
+          {
+            "line": 1116,
+            "utc_date": "2026-12-22",
+            "git_unavailable": true
+          },
+          {
+            "line": 1176,
+            "utc_date": "2026-12-22",
+            "git_unavailable": true
+          }
+        ]
+      },
+      {
+        "file_sha256": "c4034102f05a246d67ccd0e03d240b1159caa76549dd4a8ebd88e1f98e7cd1e3",
+        "mentions_current_internal_version": false,
+        "matches": [
+          {
+            "line": 313,
+            "utc_date": "2026-12-19",
+            "git_unavailable": true
+          },
+          {
+            "line": 329,
+            "utc_date": "2026-12-19",
+            "git_unavailable": true
+          },
+          {
+            "line": 403,
+            "utc_date": "2026-12-19",
+            "git_unavailable": true
+          }
+        ]
+      },
+      {
+        "file_sha256": "dad0f3573660cdf062b733861be10db2f250c36c8e5b4671e791c2e4ba5a640b",
+        "mentions_current_internal_version": false,
+        "matches": [
+          {
+            "line": 682,
+            "utc_date": "2026-12-20",
+            "git_unavailable": true
+          },
+          {
+            "line": 882,
+            "utc_date": "2026-12-20",
+            "git_unavailable": true
+          },
+          {
+            "line": 1731,
+            "utc_date": "2026-12-20",
+            "git_unavailable": true
+          },
+          {
+            "line": 1812,
+            "utc_date": "2026-12-20",
+            "git_unavailable": true
+          },
+          {
+            "line": 2913,
+            "utc_date": "2026-12-20",
+            "git_unavailable": true
+          },
+          {
+            "line": 2976,
+            "utc_date": "2026-12-20",
+            "git_unavailable": true
+          },
+          {
+            "line": 3221,
+            "utc_date": "2026-12-20",
+            "git_unavailable": true
+          },
+          {
+            "line": 3282,
+            "utc_date": "2026-12-20",
+            "git_unavailable": true
+          },
+          {
+            "line": 3328,
+            "utc_date": "2026-12-20",
+            "git_unavailable": true
+          },
+          {
+            "line": 3380,
+            "utc_date": "2026-12-20",
+            "git_unavailable": true
+          },
+          {
+            "line": 3417,
+            "utc_date": "2026-12-20",
+            "git_unavailable": true
+          }
+        ]
+      }
+    ]
+  }
+}
