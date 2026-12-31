@@ -1,0 +1,38 @@
+{
+  "reviewWindowUTC": {
+    "fromDayInclusive": "2026-12-14",
+    "throughDayInclusive": "2026-12-30",
+    "reuseCheckDay": "2026-12-27"
+  },
+  "aggregateChecks": {
+    "threads": {
+      "threads": 13,
+      "threadsWithGitCommit": 2,
+      "gitWorkingDirectories": 1,
+      "openaiWithUsage": 13
+    },
+    "native": {
+      "codexPost200": 170,
+      "codexPost400": 18,
+      "codexOther": 0,
+      "whamRoute": 0,
+      "diffMarker": 0
+    },
+    "openaiSessionRecords": 2,
+    "recordsWithDiffMarkers": 0,
+    "distinctMatchedLinesAcrossSessions": 1
+  },
+  "coverage": {
+    "threadsWithoutDetailedRecord": 11,
+    "gitThreadDayUTC": "2026-12-16",
+    "gitThreadsWithDetailedRecord": 0,
+    "firstRetainedNativeLogDayUTC": "2026-12-21",
+    "codexAnalyticsPostRecords": 188
+  },
+  "evidenceLimits": {
+    "analyticsRequestBodyRecovered": false,
+    "sourceOwnershipEstablished": false,
+    "matchedSourceLineLinkedToNetworkRequest": false,
+    "gitDiffUploadConfirmed": false
+  }
+}
